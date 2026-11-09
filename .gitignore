@@ -1,0 +1,17 @@
+# Ignorer les variables d'environnement
+.env
+encoder/config.js
+
+# Environnements virtuels Python
+.venv/
+venv/
+env/
+
+# Ignorer les fichiers Python compilés
+__pycache__/
+*.pyc
+
+# Ignorer les vidéos de test locales
+*.webm
+*.mp4
+

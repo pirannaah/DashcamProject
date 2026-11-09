@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashcam Cloud Computing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Prototype Dashcam</h1>
+        
+        <div class="controls">
+            <button id="btn-start" class="btn btn-start">Allumer la caméra</button>
+            <button id="btn-record" class="btn btn-record" disabled>Record</button>
+            <button id="btn-stop" class="btn btn-stop" disabled>Stop</button>
+            <button id="btn-download" class="btn btn-download" disabled>Download</button>
+        </div>
+
+        <div class="video-section">
+            <!-- La balise qui va afficher le flux de ta vraie webcam -->
+            <video id="webcam" autoplay playsinline muted></video>
+            
+            <!-- Un canvas caché qui sert à "prendre en photo" la vidéo -->
+            <canvas id="snapshot" style="display: none;"></canvas>
+        </div>
+
+        <div class="logs-section">
+            <h3>Logs</h3>
+            <div id="logs" class="terminal"></div>
+        </div>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
